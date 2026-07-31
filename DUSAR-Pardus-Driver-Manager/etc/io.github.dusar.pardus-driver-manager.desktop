@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Pardus Sürücü Yöneticisi (PoC)
+Comment=Donanım sürücülerini güvenli biçimde değerlendirir ve dry-run planı oluşturur
+Exec=pardus-driver-manager
+Icon=preferences-desktop-display
+Terminal=false
+Categories=Settings;System;
+Keywords=driver;sürücü;hardware;donanım;dkms;secure boot;
+

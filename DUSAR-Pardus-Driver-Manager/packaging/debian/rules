@@ -1,0 +1,10 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@ --with python3
+
+override_dh_fixperms:
+	dh_fixperms
+	chmod 0755 debian/pardus-driver-manager/usr/bin/pardus-driver-manager
+	chmod 0755 debian/pardus-driver-manager/usr/lib/pardus-driver-manager/pdm-helper
+

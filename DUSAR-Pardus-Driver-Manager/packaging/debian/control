@@ -1,0 +1,16 @@
+Source: pardus-driver-manager
+Section: admin
+Priority: optional
+Maintainer: DUSAR <team@example.invalid>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+
+Package: pardus-driver-manager
+Architecture: all
+Depends: ${misc:Depends}, ${python3:Depends}, python3-gi, gir1.2-gtk-3.0, pciutils, mokutil, policykit-1
+Suggests: dkms, packagekit
+Description: Safe graphical driver manager proof of concept for Pardus
+ Read-only hardware discovery, driver catalog matching, Secure Boot/DKMS checks,
+ and APT dry-run planning for a future Pardus Driver Manager.
+

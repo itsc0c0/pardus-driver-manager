@@ -1,0 +1,12 @@
+0000:01:00.0 VGA compatible controller [0300]: NVIDIA Corporation TU117M [GeForce GTX 1650 Mobile / Max-Q] [10de:1f91] (rev a1)
+	Subsystem: Lenovo TU117M [GeForce GTX 1650 Mobile / Max-Q] [17aa:3f9c]
+	Kernel driver in use: nouveau
+	Kernel modules: nouveau, nvidia_drm, nvidia
+0000:02:00.0 Network controller [0280]: Broadcom Inc. and subsidiaries BCM4360 802.11ac Wireless Network Adapter [14e4:43a0] (rev 03)
+	Subsystem: Broadcom Inc. and subsidiaries Device [14e4:0619]
+	Kernel modules: bcma, wl
+0000:03:00.0 Ethernet controller [0200]: Realtek Semiconductor Co., Ltd. RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller [10ec:8168] (rev 15)
+	Subsystem: Lenovo RTL8111/8168/8411 PCI Express Gigabit Ethernet Controller [17aa:3808]
+	Kernel driver in use: r8169
+	Kernel modules: r8169
+

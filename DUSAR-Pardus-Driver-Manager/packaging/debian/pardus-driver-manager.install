@@ -1,0 +1,8 @@
+src/pardus_driver_manager usr/lib/python3/dist-packages/
+data/driver-catalog.json usr/share/pardus-driver-manager/
+data/demo-lspci.txt usr/share/pardus-driver-manager/
+etc/pardus-driver-manager usr/bin/
+etc/pdm-helper usr/lib/pardus-driver-manager/
+etc/io.github.dusar.pardus-driver-manager.desktop usr/share/applications/
+etc/io.github.dusar.pardus-driver-manager.policy usr/share/polkit-1/actions/
+

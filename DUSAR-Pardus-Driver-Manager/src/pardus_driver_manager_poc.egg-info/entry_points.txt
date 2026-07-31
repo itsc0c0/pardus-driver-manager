@@ -1,0 +1,2 @@
+[console_scripts]
+pardus-driver-manager = pardus_driver_manager.cli:main

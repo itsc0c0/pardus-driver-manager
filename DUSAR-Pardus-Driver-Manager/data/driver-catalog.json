@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "distribution": "Pardus 25 candidate catalog — PoC only",
+  "drivers": [
+    {
+      "id": "nvidia-proprietary-pardus25",
+      "label": "NVIDIA tescilli sürücüsü (Pardus paketi adayı)",
+      "vendor": "NVIDIA",
+      "match": {
+        "vendor_id": "10de",
+        "class_codes": ["0300", "0302"]
+      },
+      "kind": "proprietary",
+      "packages": ["nvidia-driver-full"],
+      "module_names": ["nvidia", "nvidia_drm", "nvidia-drm"],
+      "package_source": "Pardus resmi deposu; sürüm ve imza politikası bakımcı tarafından doğrulanmalıdır.",
+      "requires_headers": true,
+      "requires_reboot": true,
+      "secure_boot_impact": "signed-or-mok",
+      "installable": false,
+      "priority": 20,
+      "notes": [
+        "Mevcut Pardus Nvidia Installer'ın yerine geçme iddiası taşımaz; birleşik yönetici için aday sağlayıcıdır.",
+        "Secure Boot açıkken MOK kaydı gerekiyorsa kullanıcı reboot sırasında fiziksel onay verir."
+      ]
+    },
+    {
+      "id": "nvidia-nouveau",
+      "label": "Nouveau açık kaynak sürücüsü (bilgilendirme)",
+      "vendor": "NVIDIA",
+      "match": {
+        "vendor_id": "10de",
+        "class_codes": ["0300", "0302"]
+      },
+      "kind": "open-source",
+      "packages": [],
+      "module_names": ["nouveau"],
+      "package_source": "Çekirdek içi sürücü; paket işlemi tanımlı değildir.",
+      "requires_headers": false,
+      "requires_reboot": false,
+      "secure_boot_impact": "none",
+      "installable": false,
+      "priority": 40,
+      "notes": [
+        "Açık kaynak alternatifi görünür kılınır; bu PoC otomatik sürücü değiştirme yapmaz."
+      ]
+    },
+    {
+      "id": "broadcom-wl-pardus25",
+      "label": "Broadcom STA/wl DKMS sürücüsü (Pardus paketi adayı)",
+      "vendor": "Broadcom",
+      "match": {
+        "vendor_id": "14e4",
+        "class_codes": ["0280"]
+      },
+      "kind": "dkms",
+      "packages": ["broadcom-sta-dkms"],
+      "module_names": ["wl"],
+      "package_source": "Pardus resmi deposu; kesin PCI kimliği eşlemesi bakımcı tarafından doğrulanmalıdır.",
+      "requires_headers": true,
+      "requires_reboot": true,
+      "secure_boot_impact": "signed-or-mok",
+      "installable": false,
+      "priority": 10,
+      "notes": [
+        "Kablosuz aygıtın mevcut bağlantısı canlı oturumda otomatik kaldırılmaz.",
+        "Çevrimdışı kullanım için önceden doğrulanmış medya/offline bundle tasarımı ayrı bir fazdır."
+      ]
+    },
+    {
+      "id": "realtek-firmware-pardus25",
+      "label": "Realtek üretici yazılımı (Pardus paketi adayı)",
+      "vendor": "Realtek",
+      "match": {
+        "vendor_id": "10ec",
+        "class_codes": ["0200", "0280"]
+      },
+      "kind": "firmware",
+      "packages": ["firmware-realtek"],
+      "module_names": [],
+      "package_source": "Pardus resmi deposu; aygıt/çekirdek sürümü doğrulaması bakımcı tarafından yapılmalıdır.",
+      "requires_headers": false,
+      "requires_reboot": true,
+      "secure_boot_impact": "none",
+      "installable": false,
+      "priority": 10,
+      "notes": [
+        "Realtek için genel olarak çekirdek dışı DKMS varsayımı yapılmaz; bu giriş firmware seçeneğini temsil eder."
+      ]
+    }
+  ]
+}
+
