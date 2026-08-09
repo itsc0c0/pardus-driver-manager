@@ -79,13 +79,3 @@ GTK3 GUI / CLI (ayrıcalıksız)
 
 Gerçek paket uygulama akışı yalnız aşağıdaki şartlar geçtikten sonra etkinleştirilmelidir: paketlenmiş root-owned katalog, kesin aygıt eşlemesi, APT simülasyonu, hazır çekirdek başlığı/DKMS ve Secure Boot için kullanıcı onayı. Ayrıntılar: [mimari](docs/ARCHITECTURE.md) ve [güvenlik](docs/GUVENLIK.md).
 
-## TEKNOFEST teslimi
-
-Forma kullanılacak güncel ve doğrulanabilir metin [docs/TEKNOFEST_GONDERIM_METNI.md](docs/TEKNOFEST_GONDERIM_METNI.md) dosyasındadır. Eski “Pardus'ta hiçbir GUI sürücü aracı yoktur” ifadesi kullanılmamalıdır: resmi NVIDIA aracı mevcut olduğundan, bu projenin özgün kapsamı birleşik/çoklu donanım yönetimidir.
-
-Ekran görüntülerini gerçek Pardus VM veya cihazda üretmek için [demo ve kanıt runbook](docs/DEMO_VE_EKRAN_GORUNTUSU.md) dosyasını izleyin.
-
-## Katkı ve lisans
-
-Katalog veya yetkili işlem katmanı değişiklikleri için [CONTRIBUTING.md](CONTRIBUTING.md) içindeki doğrulama kuralları zorunludur. Bu PoC'nin özgün kodu MIT lisanslıdır; mevcut Pardus projelerinden kod veya varlık kopyalanmamıştır.
-
