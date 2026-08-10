@@ -77,4 +77,4 @@ GTK3 GUI / CLI (ayrıcalıksız)
                            (yalnız katalog kimliği, shell yok, dış depo yok)
 ```
 
-Gerçek paket uygulama akışı yalnız aşağıdaki şartlar geçtikten sonra etkinleştirilmelidir: paketlenmiş root-owned katalog, kesin aygıt eşlemesi, APT simülasyonu, hazır çekirdek başlığı/DKMS ve Secure Boot için kullanıcı onayı. Ayrıntılar: [mimari](docs/ARCHITECTURE.md) ve [güvenlik](docs/GUVENLIK.md).
+Gerçek paket uygulama akışı yalnız aşağıdaki şartlar geçtikten sonra etkinleştirilmelidir: paketlenmiş root-owned katalog, kesin aygıt eşlemesi, APT simülasyonu, hazır çekirdek başlığı/DKMS ve Secure Boot için kullanıcı onayı. Ayrıntılar: [mimari](DUSAR-Pardus-Driver-Manager/docs/ARCHITECTURE.md) ve [güvenlik](DUSAR-Pardus-Driver-Manager/docs/GUVENLIK.md).
