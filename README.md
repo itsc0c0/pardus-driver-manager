@@ -37,10 +37,8 @@ Pardus/Debian üzerinde GTK arayüzünü açmak için:
 sudo apt install python3 python3-gi gir1.2-gtk-3.0 pciutils mokutil
 git clone https://github.com/itsc0c0/pardus-driver-manager.git
 cd pardus-driver-manager/DUSAR-Pardus-Driver-Manager
-PYTHONPATH=src python3 -m pardus_driver_manager --demo
+PYTHONPATH=src python3 -m pardus_driver_manager
 ```
-
-`--demo`, ekran görüntüsü için sabit örnek donanım kullanır; gerçek cihazınız taranmaz. Gerçek makineyi salt-okunur taramak için:
 
 ```bash
 PYTHONPATH=src python3 -m pardus_driver_manager --cli
@@ -55,7 +53,7 @@ PYTHONPATH=src python3 -m pardus_driver_manager --demo --plan realtek-firmware-p
 
 ## Test
 
-Haricî Python paketi gerekmeden, GUI yüklemeden test edilir:
+Harici Python paketi gerekmeden, GUI yüklemeden test edilir:
 
 ```bash
 PYTHONPATH=src python3 -m unittest discover -s tests -v
