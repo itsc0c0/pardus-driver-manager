@@ -1,4 +1,4 @@
-# Pardus Sürücü Yöneticisi — PoC
+# Pardus Sürücü Yöneticisi
 
 Pardus için birleşik bir **Sürücü Yöneticisi** fikrinin çalışan, güvenli kavram kanıtı. PCI kimlikleri üzerinden aygıtları algılar, sürüm kontrollü yerel katalogla eşleştirir, DKMS ve Secure Boot ön koşullarını açıklar ve yalnızca **APT dry-run** işlem planı üretir.
 
@@ -8,7 +8,7 @@ Pardus için birleşik bir **Sürücü Yöneticisi** fikrinin çalışan, güven
 
 Pardus'ta NVIDIA için grafiksel bir araç vardır. Ancak çoklu donanım için keşfedilebilir tek bir akış; katalogla eşleme, DKMS/çekirdek başlığı kontrolü, Secure Boot'a bağlı kullanıcı adımı, işlem geçmişi ve kontrollü kaldırma planını birlikte ele alan bir yönetim katmanı geliştirme fırsatı vardır. Bu PoC, yarışmadaki Geliştirme kategorisi için bu boşluğu somut ve test edilebilir biçimde gösterir.
 
-## PoC'nin yaptığı / yapmadığı
+## yaptığı / yapmadığı
 
 Yapar:
 
